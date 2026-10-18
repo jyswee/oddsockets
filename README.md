@@ -191,7 +191,7 @@ Worker dashboard sections (`admin worker <id> <section>`): `stats`, `channels`, 
 
 ## SDKs
 
-Prefer to build it into your app? OddSockets ships a native SDK for every major language and runtime — same real-time channels, pub/sub, and presence, idiomatic to each stack. Each card links to its maintained repo; for a 60-second install + connect snippet in your language, see [`examples/`](examples/).
+Prefer to build it into your app? OddSockets ships a native SDK for every major language and runtime — same real-time channels, pub/sub, and presence, idiomatic to each stack. Each card links to its maintained repo; for a 60-second install + connect snippet in your language, see [`examples/`](https://github.com/jyswee/oddsockets/tree/main/examples).
 
 <table>
 <tr>
