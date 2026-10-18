@@ -11,5 +11,9 @@ tests/
 CLAUDE.md
 bin/
 
+# Operator reference — names the backing topology, must stay off the public repo
+# and out of the npm tarball (FEAT-2026-1018-0049)
+ADMIN.md
+
 # Local screenshot scratch
 tmp-screenshots/
