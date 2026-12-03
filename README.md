@@ -31,7 +31,7 @@ Each demo below is a **real CLI session** — a throwaway account, a real key, r
 ## Install
 
 ```bash
-npm install -g oddsockets
+npm install -g @oddsockets/cli
 ```
 
 ## Quick Start
