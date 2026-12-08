@@ -18,7 +18,7 @@ No API key yet? Connect keyless and call `oddsockets_get_started`, then `oddsock
 ### CLI — one command in the terminal
 
 ```bash
-npm install -g oddsockets
+npm install -g @oddsockets/cli
 oddsockets signup            # self-provision an app + key
 oddsockets publish alerts 'deploy shipped'
 oddsockets subscribe alerts  # live tail
