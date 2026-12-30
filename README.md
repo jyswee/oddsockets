@@ -37,8 +37,9 @@ npm install -g @oddsockets/cli
 ## Quick Start
 
 ```bash
-# 1. Sign up (instant API key, no email verification)
-oddsockets signup my-app --local
+# 1. Sign up: open the card link it prints (7-day free trial; nothing is
+#    created until the card is approved), and the CLI saves your API key
+oddsockets signup my-app --email you@example.com --local
 
 # 2. Publish a message
 oddsockets publish my-channel "Hello from the CLI!"
@@ -102,14 +103,15 @@ URL:  https://mcp.oddsockets.ai/sse
 Auth: Authorization: Bearer YOUR_API_KEY
 ```
 
-No key yet? Connect keyless and call `oddsockets_get_started`, then `oddsockets_signup` to self-provision an app and mint your own key — then reconnect with the `Bearer` header to unlock every tool. Same account, same channels as the CLI.
+No key yet? Connect keyless and call `oddsockets_get_started`, then `oddsockets_signup` (it returns a card link for the human) and `oddsockets_signup_collect` once the card is approved — then reconnect with the `Bearer` header to unlock every tool. Same account, same channels as the CLI.
 
 ## Commands
 
 ### Setup
 | Command | Description |
 |---------|-------------|
-| `oddsockets signup <app> [--email x] [--local]` | Sign up, get instant API key |
+| `oddsockets signup <app> --email x [--local]` | Sign up: card link for a 7-day free trial, API key saved once the card is approved |
+| `oddsockets signup --collect` | Collect the API key for a signup started earlier |
 | `oddsockets login --key KEY [--local]` | Save existing API key |
 | `oddsockets logout [--local]` | Clear config |
 | `oddsockets me` | Account info + plan |
